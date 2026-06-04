@@ -1,0 +1,8 @@
+[
+    {
+        "event_type": "Potential Brute-Force Attack",
+        "source_ip": "203.0.113.5",
+        "failed_attempts": 4,
+        "remediation_action": "Block IP at Firewall"
+    }
+]
