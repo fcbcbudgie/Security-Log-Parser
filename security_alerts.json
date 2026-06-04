@@ -1,8 +1,14 @@
 [
     {
-        "event_type": "Potential Brute-Force Attack",
+        "severity": "CRITICAL",
+        "risk_score": 100,
         "source_ip": "203.0.113.5",
         "failed_attempts": 4,
-        "remediation_action": "Block IP at Firewall"
+        "users_targeted": [
+            "mysql",
+            "admin",
+            "root"
+        ],
+        "mitigation": "Isolate IP asset at perimeter firewall"
     }
 ]
