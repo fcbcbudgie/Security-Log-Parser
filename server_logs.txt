@@ -1,0 +1,8 @@
+2026-06-04 09:15:02 INFO  192.168.1.50 User 'admin' logged in successfully.
+2026-06-04 09:16:11 WARN  203.0.113.5  Failed login attempt for user 'root'.
+2026-06-04 09:16:14 WARN  203.0.113.5  Failed login attempt for user 'root'.
+2026-06-04 09:16:18 WARN  203.0.113.5  Failed login attempt for user 'admin'.
+2026-06-04 09:17:45 INFO  192.168.1.12 User 'paola' logged in successfully.
+2026-06-04 09:18:22 WARN  198.51.100.7 Failed login attempt for user 'guest'.
+2026-06-04 09:19:01 WARN  203.0.113.5  Failed login attempt for user 'mysql'.
+2026-06-04 09:20:11 INFO  192.168.1.50 User 'admin' logged out.

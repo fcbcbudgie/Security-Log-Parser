@@ -1,0 +1,39 @@
+# ==========================================
+# Python Clutter & Cache
+# ==========================================
+# Precompiled Python bytecode (makes your scripts run faster locally, but changes constantly)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================================
+# Environments & Dependencies
+# ==========================================
+# Local virtual environments (contains thousands of dependency files you don't want on GitHub)
+.venv/
+venv/
+ENV/
+env/
+
+# ==========================================
+# Operating System Junk
+# ==========================================
+# macOS specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows specific files
+Thumbs.db
+Ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# IDEs and Code Editors (Optional but helpful)
+# ==========================================
+# Folder generated if you use VS Code
+.vscode/
+
+# Folder generated if you use PyCharm
+.idea/
